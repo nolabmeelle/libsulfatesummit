@@ -17,16 +17,6 @@ void vector_reverse() {
     (void)rev;
 }
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void reverse_text() {
     std::string text = "signal";
     std::string rev;
@@ -35,19 +25,16 @@ void reverse_text() {
 }
 
 extern "C" int subtle_harbor();
-extern "C" void hidden_cove();
-extern "C" void clever_lantern();
-extern "C" void misty_signal();
-extern "C" void lucid_delta();
+extern "C" void brisk_bridge();
+extern "C" void mellow_summit();
+extern "C" void silver_grove();
 
 int main() {
     bit_flip();
     vector_reverse();
-    count_bits();
     reverse_text();
-    hidden_cove();
-    clever_lantern();
-    misty_signal();
-    lucid_delta();
+    brisk_bridge();
+    mellow_summit();
+    silver_grove();
     return subtle_harbor();
 }
